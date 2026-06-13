@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="D:/--Automation study-Jeetu--/Selenium Notes+Downloads/Isha/SeleniumConcepts/seleniumAutomationIshaMaven/src/test/java/RestAssured/Day77/BaseTest.java">
+        <classes/>
+    </test>
+    <test verbose="2" preserve-order="true"
+          name="D:/--Automation study-Jeetu--/Selenium Notes+Downloads/Isha/SeleniumConcepts/seleniumAutomationIshaMaven/src/test/java/RestAssured/Day77/E2EApiTesting.java">
+        <classes>
+            <class name="RestAssured.Day77.E2EApiTesting">
+                <methods>
+                    <include name="createAccount"/>
+                    <include name="viewAccountDetails"/>
+                    <include name="modifyAccountDetails"/>
+                    <include name="deleteAccountDetails"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
